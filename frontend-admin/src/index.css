@@ -1,0 +1,7 @@
+/* src/index.css for productzone-seller-admin */
+
+body {
+  font-family: 'Arial', sans-serif; /* Simple font for admin panel */
+  margin: 0;
+  background-color: #f8f9fa; /* CRITICAL: Ensure light background */
+}

@@ -1,0 +1,66 @@
+# ==============================
+# 🔹 Backend - Django
+# ==============================
+
+# Virtual environment
+backend/venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Database
+backend/db.sqlite3
+
+# Media & static (generated)
+backend/media/
+backend/staticfiles/
+
+# Environment variables
+backend/.env
+.env
+
+# ==============================
+# 🔹 Frontend - React (Buyer & Seller)
+# ==============================
+
+# Node modules
+frontend-buyer/node_modules/
+frontend-seller-admin/node_modules/
+
+# Build output
+frontend-buyer/build/
+frontend-seller-admin/build/
+frontend-buyer/dist/
+frontend-seller-admin/dist/
+
+# Frontend env files
+frontend-buyer/.env
+frontend-seller-admin/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==============================
+# 🔹 General
+# ==============================
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+
+# Lock files (keep if you want reproducible builds)
+# package-lock.json
+# yarn.lock
